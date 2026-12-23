@@ -14,3 +14,5 @@ You can setup 6-part-cron expressions in the component and get records with foll
 | NEXT_DAY_OF_WEEK  | Next event: day of week         |
 | NEXT_YEAR         | Next event: year                |
 
+## Compatibility
+The component works with Talend Studio and with [Talaxie](https://talaxie.github.io/) ([talaxie.deilink.fr](https://talaxie.deilink.fr)), the open source alternative to Talend Studio.
